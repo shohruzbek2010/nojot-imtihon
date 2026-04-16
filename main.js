@@ -96,7 +96,7 @@ let b2 = 20; // xato
 
 // const
 // o'zgarmas qiymat
-// e'lon qilganda qiymat berish shart
+// e'lon qilganda qiymat berish shartttt
 
 const c1 = 10;
 // c1 = 20;  xato
