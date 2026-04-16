@@ -1,3 +1,4 @@
+// shohruzbek shuhratov
 // 1 juft yoki toq son
 let son1 = +prompt("Son kiriting:");
 
